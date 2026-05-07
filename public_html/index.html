@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Конвертер валют</title>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <script src = "js/script.js"></script>
+</head>
+
+<body>
+    
+    <header>
+        <div class="header-content">
+            <div class="student-info">
+                <strong>Лабораторная работа №3</strong> 
+                <br>Выполнил: Студент <br> 25ВП1 <br>Айсин В.А. <br> Вариант 1
+            </div>
+            <div class="task-description">
+                <strong>Задание:</strong> <br>Конвертер валют $ ↔ руб 
+                (сконвертированные значения должны добавляться в таблицу на 
+                странице после выполнения конвертации).
+            </div>
+        </div>
+    </header>
+    
+    <h1>Конвертер валют</h1>
+    
+    <div id="converter-form">
+        <input type="text" id="amount" placeholder="Сумма в долларах"
+               onkeypress="return validateInput(event)"
+               autocomplete="off">
+        <button onclick="convertCurrency()">Конвертировать</button>
+    </div>
+    
+    <h2>История конвертаций</h2>
+    <table id="conversion-table">
+        <thead>
+            <tr>
+                <th>№</th>
+                <th>Доллары ($)</th>
+                <th>Рубль (₽)</th>
+                <th>Курс</th>
+                <th>Дата конвертации</th>
+            </tr>
+        </thead>
+        <tbody>            
+        </tbody>
+    </table>
+</body>
+</html>
